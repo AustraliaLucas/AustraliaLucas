@@ -1,16 +1,17 @@
-## Hi there 👋
+# Howdy, I'm AustraliaLucas 📚
 
-<!--
-**AustraliaLucas/AustraliaLucas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network engineer who loves hiking and origami
 
-Here are some ideas to get you started:
+> Hi everyone! Exploring compilers and runtimes • C++ & Python • espresso 🚀 🔧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `Python & pandas`
+- `Rust & WebAssembly`
+- `JavaScript & Node.js`
+- `C & Linux`
+- `Python & SQL`
+- 🔭 Currently building a weekend experiment
+- 🎯 Interested in CLI design and testing
+- 💬 Ask me about automation
+- ⚡ I prefer tabs, but I will not fight you about it.
+
+_That's all for now — have a great day._
